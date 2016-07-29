@@ -1,6 +1,6 @@
 #Notes
 
-All the stuff here is created as a part of Kaggle's Talking-Data
+All the stuff here is created as a part of Kaggle's [Talking-Data](https://www.kaggle.com/c/talkingdata-mobile-user-demographics).
 
 [I'm an inline-style link](https://www.google.com)
 
