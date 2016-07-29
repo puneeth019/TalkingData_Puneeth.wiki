@@ -10,7 +10,7 @@ In [read-data.R](https://github.com/puneeth019/TalkingData/blob/master/read-data
 The code looks neat & simple after using the `readr` package as the number of lines in the code are reduced from 23 to 11. And operations such as `options(stringsAsFactors = FASLE)` & converting `data.frame`s into `tibble` using `tbl_df` are not required in the latter script. The width of the code is also reduced due to efficient usage of `col_types` argument in `readr` and also reading data with `readr`is a lot faster.
 
 ###Notes
-Two points to note here are the difference between `read.csv` & `read_csv` commands and also the difference between argument `colClasses` in the former script to `col_types` in the latter script.
+Two points to note here are the difference between `read.csv` & `read_csv` commands and also differences in similar arguments `colClasses` & `col_types`.
 
 ###Credits
 Thanks [Kaggle](https://www.kaggle.com/) for the motivation and [adam-p](https://github.com/adam-p)'s [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) for the cheatsheet.
