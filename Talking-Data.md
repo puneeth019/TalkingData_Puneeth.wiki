@@ -5,7 +5,7 @@
 All the stuff here is created as a part of Kaggle's [Talking-Data](https://www.kaggle.com/c/talkingdata-mobile-user-demographics) competition and also as my efforts towards learning R.
 
 ###Description
-The code [read-data.R](https://github.com/puneeth019/TalkingData/blob/master/read-data.R) is written using `dplyr` package, whereas the code [read-data_readr.R](https://github.com/puneeth019/TalkingData/blob/master/read-data_readr.R) is written using `readr` package.
+The code [read-data.R](https://github.com/puneeth019/TalkingData/blob/master/read-data.R) is written using `read_csv` command, whereas the code [read-data_readr.R](https://github.com/puneeth019/TalkingData/blob/master/read-data_readr.R) is written using `readr` package.
 
 ###Observations
 It can clearly be seen that the code is simple & neat after using the `readr` package. The number of lines in the code are obviously reduced, and at the same time operations such as setting global option using `options(stringsAsFactors = FASLE)` & converting `data.frame`s into `tibble` using `tbl_df` are not required. The width of the code is also reduced due to efficient usage of `col_types` argument in `readr` and also reading data with `readr`is a lot faster.
