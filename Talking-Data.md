@@ -1,7 +1,7 @@
 #Notes
 All the stuff here is created as a part of Kaggle's [Talking-Data](https://www.kaggle.com/c/talkingdata-mobile-user-demographics) competition and also as my efforts towards learning R.
 
-The code [basic_cleaning.R](https://github.com/puneeth019/TalkingData/blob/master/basic_cleaning.R) is written only using `dplyr` package, whereas the code [advanced_cleaning.R](https://github.com/puneeth019/TalkingData/blob/master/readr_cleaning.R) is written using `dplyr as well as  ``readr` package.
+The code [cleaning_using_dplyr.R](https://github.com/puneeth019/TalkingData/blob/master/cleaning_using_dplyr.R) is written using `dplyr` package, whereas the code [advanced_cleaning.R](https://github.com/puneeth019/TalkingData/blob/master/readr_cleaning.R) is written using `readr` package.
 
 It can clearly be seen that the code is simple & neat after using the `readr` package. The number of lines in the code are obviously reduced, and at the same time operations such as setting global option using `options(stringsAsFactors = FASLE)` & converting `data.frame`s into tibble using `tbl_df` are not required. In addition to that, the width of the code is also reduced due to efficient usage of `colClasses` argument in `readr`.
 
