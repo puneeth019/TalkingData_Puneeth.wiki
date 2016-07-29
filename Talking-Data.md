@@ -1,4 +1,8 @@
 #Notes
-All the stuff here is created as a part of Kaggle's [Talking-Data](https://www.kaggle.com/c/talkingdata-mobile-user-demographics) competition. And at the same time this is also  part of my effort towards learning markdown.
+All the stuff here is created as a part of Kaggle's [Talking-Data](https://www.kaggle.com/c/talkingdata-mobile-user-demographics) competition and as my efforts towards learning R.
 
-The code [basic_cleaning.R](https://github.com/puneeth019/TalkingData/blob/master/basic_cleaning.R) is written without using  "readr"
+The code [basic_cleaning.R](https://github.com/puneeth019/TalkingData/blob/master/basic_cleaning.R) is written without using  `readr` package, whereas the code [advanced_cleaning.R](https://github.com/puneeth019/TalkingData/blob/master/readr_cleaning.R) is written using the `readr` package.
+
+It can clearly be seen that the code is simple & neat after using the `readr` package. The number of lines in the code are obviously reduced, and at the same time operations such as setting global option using `options(stringsAsFactors = FASLE)` & converting `data.frame`s into tibble using `tbl_df` are not required. In addition to that, the width of the code is also reduced due to efficient usage of `colClasses` argument in `readr`.
+
+Thanks a lot for [Kaggle](https://www.kaggle.com/) and [adam-p]() [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).
