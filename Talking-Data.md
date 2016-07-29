@@ -1,5 +1,5 @@
 #Notes
-All the stuff here is created as a part of Kaggle's [Talking-Data](https://www.kaggle.com/c/talkingdata-mobile-user-demographics) competition and as my efforts towards learning R.
+All the stuff here is created as a part of Kaggle's [Talking-Data](https://www.kaggle.com/c/talkingdata-mobile-user-demographics) competition and also as my efforts towards learning R.
 
 The code [basic_cleaning.R](https://github.com/puneeth019/TalkingData/blob/master/basic_cleaning.R) is written without using  `readr` package, whereas the code [advanced_cleaning.R](https://github.com/puneeth019/TalkingData/blob/master/readr_cleaning.R) is written using the `readr` package.
 
