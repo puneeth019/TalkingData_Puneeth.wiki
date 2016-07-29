@@ -1,5 +1,5 @@
 #Thoughts
-##`dplyr` versus `readr` for reading data
+##advantages of `readr` for reading data
 
 ###Motivation
 All the stuff here is created as a part of Kaggle's [Talking-Data](https://www.kaggle.com/c/talkingdata-mobile-user-demographics) competition and also as my efforts towards learning R.
