@@ -1,7 +1,7 @@
 ##`readr` package
 
 ###Motivation
-All the stuff here is created as a part of Kaggle's [Talking-Data](https://www.kaggle.com/c/talkingdata-mobile-user-demographics) competition and also as my efforts towards learning R.
+All the stuff here is created as a part of Kaggle's [Talking-Data](https://www.kaggle.com/c/talkingdata-mobile-user-demographics) competition and my efforts towards learning R.
 
 ###Description
 In [read-data.R](https://github.com/puneeth019/TalkingData/blob/master/read-data.R) input data is read using `base::read_csv` command, whereas in [read-data_readr.R](https://github.com/puneeth019/TalkingData/blob/master/read-data_readr.R) data is read using `readr` package.
