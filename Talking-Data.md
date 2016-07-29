@@ -14,4 +14,4 @@ It can clearly be seen that the code is simple & neat after using the `readr` pa
 Two points to note here are the difference between `read.csv` & `read_csv` commands and also the difference between argument `colClasses` is changed to `col_types`.
 
 ###Credits
-Thanks [Kaggle](https://www.kaggle.com/) for the motivation and [adam-p](https://github.com/adam-p)'s [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) for cheatsheet.
+Thanks [Kaggle](https://www.kaggle.com/) for the motivation and [adam-p](https://github.com/adam-p)'s [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) for the cheatsheet.
