@@ -1,4 +1,4 @@
-#Notes
+#`dplyr` versus `readr` for reading data
 All the stuff here is created as a part of Kaggle's [Talking-Data](https://www.kaggle.com/c/talkingdata-mobile-user-demographics) competition and also as my efforts towards learning R.
 
 The code [read-data_dplyr.R](https://github.com/puneeth019/TalkingData/blob/master/read-data_dplyr.R) is written using `dplyr` package, whereas the code [read-data_readr.R](https://github.com/puneeth019/TalkingData/blob/master/read-data_readr.R) is written using `readr` package.
