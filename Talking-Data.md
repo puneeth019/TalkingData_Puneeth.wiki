@@ -1,4 +1,3 @@
-#Thoughts
 ##`readr` package
 
 ###Motivation
