@@ -13,4 +13,4 @@ After using the `readr` package the code looks neat & simple as the number of li
 Two points to note here are the difference between `read.csv` & `read_csv` commands and also differences in similar arguments `colClasses` & `col_types`.
 
 ###Credits
-Thanks [Kaggle](https://www.kaggle.com/) for the motivation and [adam-p](https://github.com/adam-p)'s [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet).
+Thanks [Kaggle](https://www.kaggle.com/) for the motivation and [adam-p](https://github.com/adam-p)'s [Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) for Markdown.
