@@ -143,7 +143,7 @@ app_labels
 ```
 
 ###2.5 *phone_brand_device_model.csv*
-This file contains `device id`s, `phone_brand`, and models
+This file contains `device_id`s, `phone_brand`, and models
 
 ```R
 phone_brand_device_model <- read_csv("phone_brand_device_model.csv/phone_brand_device_model.csv",
