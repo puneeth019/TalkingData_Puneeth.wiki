@@ -98,7 +98,8 @@ app_events
 Apps' labels and their categories in text.
 
 ```R
-label_categories <- read_csv("label_categories.csv/label_categories.csv", col_types = "ic")
+label_categories <- read_csv("label_categories.csv/label_categories.csv",
+                             col_types = "ic")
 label_categories
 
 # A tibble: 930 x 2
@@ -144,7 +145,8 @@ app_labels
 This file contains `device id`s, `phone_brand`, and models
 
 ```R
-phone_brand_device_model <- read_csv("phone_brand_device_model.csv/phone_brand_device_model.csv", col_types = "ccc")
+phone_brand_device_model <- read_csv("phone_brand_device_model.csv/phone_brand_device_model.csv",
+                                     col_types = "ccc")
 phone_brand_device_model
 
 # A tibble: 187,245 x 3
