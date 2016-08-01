@@ -1,5 +1,4 @@
-##Reading Data
-##Advantages of [`readr`](https://cran.r-project.org/web/packages/readr/index.html) package
+##Reading Data - Advantages of [`readr`](https://cran.r-project.org/web/packages/readr/index.html) package
 
 ###Motivation
 All the stuff that's created here is as a part of Kaggle's [Talking-Data](https://www.kaggle.com/c/talkingdata-mobile-user-demographics) competition and my efforts towards learning R.
