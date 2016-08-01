@@ -34,7 +34,8 @@ Thanks [Kaggle](https://www.kaggle.com/) for the motivation and [adam-p](https:/
 The training data-set.
 
 ```R
-gender_age_train <- read_csv("gender_age_train.csv/gender_age_train.csv", col_types = "ccic")
+gender_age_train <- read_csv("gender_age_train.csv/gender_age_train.csv",
+                             col_types = "ccic")
 gender_age_train
 
 # A tibble: 74,645 x 4
