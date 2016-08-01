@@ -94,7 +94,7 @@ app_events
 # ... with 32,473,057 more rows
 ```
 
-###2.3 *label_categories.csv *
+###2.3 *label_categories.csv*
 Apps' labels and their categories in text.
 
 ```R
